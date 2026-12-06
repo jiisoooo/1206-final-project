@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turtles Swim Faster Than Expected — Secret Agent Recruitment</title>
+  <!-- CSS 연결 순서: 공통·레이아웃 → 애니메이션 → 반응형(항상 마지막) -->
+  <link rel="stylesheet" href="css/common.css" />
+  <link rel="stylesheet" href="css/animation.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <input class="visually-hidden" type="radio" name="theme" id="theme-white" checked aria-label="White theme" />
+  <input class="visually-hidden" type="radio" name="theme" id="theme-orange" aria-label="Orange theme" />
+  <input class="visually-hidden" type="radio" name="theme" id="theme-black" aria-label="Black theme" />
+
+  <header class="header">
+    <nav class="header-nav" aria-label="Main menu">
+      <a href="#information">Information</a>
+      <a href="#qualifications">Qualifications</a>
+      <a href="#benefit">Benefit</a>
+      <a href="#faq">FAQ</a>
+      <a href="#application">Application</a>
+    </nav>
+    <a class="header-tel" href="tel:045-682-76">045-682-76</a>
+  </header>
+
+  <aside class="warning">
+    <label class="dot dot-white" for="theme-white" data-label="White" aria-label="Switch to white theme"></label>
+    <label class="dot dot-orange" for="theme-orange" data-label="Orange" aria-label="Switch to orange theme"></label>
+    <label class="dot dot-black" for="theme-black" data-label="Black" aria-label="Switch to black theme"></label>
+    <span class="dot dot-deco" aria-hidden="true"></span>
+    <h2>Warning</h2>
+    <p>
+      This site is accessible only<br />
+      to authorized users. The<br />
+      disclosure of information is<br />
+      strictly prohibited. Should<br />
+      any information from this<br />
+      site be leaked, your<br />
+      identity will not be<br />
+      protected,<br />
+      and we will take<br />
+      immediate action<br />
+      in accordance with<br />
+      our internal policies.<br />
+      If you do not agree to<br />
+      maintain security, please<br />
+      leave this page<br />
+      immediately.
+    </p>
+  </aside>
+
+  <main>
+    <section class="hero">
+      <h1 class="visually-hidden">Secret Agent Recruitment — Turtles Swim Faster Than Expected</h1>
+      <img class="hero-image" src="images/hero.png" alt="Halftone photo of fruit stacked on a market stall" />
+      <p class="hero-lead lead-desktop">
+        Do you worry about going unnoticed by others?<br />
+        Are you bored with the same repetitive daily routine?<br />
+        Your ordinariness is the ultimate weapon our organization needs right now.<br />
+        Just as a turtle can swim surprisingly fast once it’s in the water,<br />
+        it’s time to awaken your hidden spy instincts.<br />
+        Apply to become a secret agent today!
+      </p>
+      <p class="hero-lead lead-mobile">
+        Welcome.<br />
+        You are a qualified spy.<br />
+        Read the following notes,<br />
+        and if this suits you,<br />
+        please join us as a fellow spy.
+      </p>
+    </section>
+
+    <section class="information" id="information">
+      <h2 class="section-title">Information</h2>
+      <ul class="information-list">
+        <li class="information-item" data-alt="be ordinary">qualifications</li>
+        <li class="information-item" data-alt="19+">age</li>
+        <li class="information-item" data-alt="Japanese">language</li>
+        <li class="information-item" data-alt="third country">location</li>
+        <li class="information-item" data-alt="irregular&#10;meetings">training</li>
+        <li class="information-item" data-alt="¥0">educational&#10;spending</li>
+      </ul>
+    </section>
+
+    <section class="qualifications split" id="qualifications">
+      <h2 class="section-title">Qualifications</h2>
+      <ul class="qualification-list">
+        <li class="qualification-card">
+          <img class="card-image" src="images/qual-market.webp" alt="Woman shopping at a market, halftone photo" />
+          <h3 class="card-title">A person<br />doing ordinary grocery shopping at a market</h3>
+          <p class="card-text">Buy ordinary ingredients at a reasonable price.</p>
+        </li>
+        <li class="qualification-card">
+          <img class="card-image" src="images/qual-cooking.webp" alt="Bowl of ramen, halftone photo" />
+          <h3 class="card-title">A person<br />who cooks with an average taste</h3>
+          <p class="card-text">Do not make the main dish too delicious.</p>
+        </li>
+        <li class="qualification-card">
+          <img class="card-image" src="images/qual-menu.webp" alt="Two people eating at a restaurant, halftone photo" />
+          <h3 class="card-title">A person<br />who orders a dish that doesn’t stand out</h3>
+          <p class="card-text">Select a menu item so ordinary that the restaurant staff will forget about it once they
+            turn away.</p>
+        </li>
+        <li class="qualification-card">
+          <img class="card-image" src="images/qual-raffle.webp" alt="Raffle drawing machine, halftone photo" />
+          <h3 class="card-title">A person<br />with no luck in any raffle, lottery, or event</h3>
+          <p class="card-text">Do not draw attention by winning.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="benefit split" id="benefit">
+      <h2 class="section-title">Benefit</h2>
+      <ul class="benefit-list">
+        <li class="benefit-item">
+          <figure>
+            <img src="images/benefit-gun.webp" alt="Handgun and magazine, halftone image" />
+            <figcaption class="benefit-caption"><span class="benefit-number">1</span>Gun</figcaption>
+          </figure>
+        </li>
+        <li class="benefit-item">
+          <figure>
+            <img src="images/benefit-case.webp" alt="Open briefcase full of cash, halftone image" />
+            <figcaption class="benefit-caption"><span class="benefit-number">2</span>¥5,000,000</figcaption>
+          </figure>
+        </li>
+        <li class="benefit-item">
+          <figure>
+            <img src="images/benefit-agent.webp" alt="Man in sunglasses with crossed arms, halftone image" />
+            <figcaption class="benefit-caption"><span class="benefit-number">3</span>Partner</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2 class="section-title">FAQ</h2>
+      <ol class="faq-list">
+        <li class="faq-item">
+          <span class="faq-number">1</span>
+          <div>
+            <h3 class="question">What is the standard for being ordinary?</h3>
+            <p class="answer">After an in-person interview, we will decide whether to proceed based on internal
+              discussions.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <span class="faq-number">2</span>
+          <div>
+            <h3 class="question">Is there a spy training curriculum?</h3>
+            <p class="answer">Yes, there is. The curriculum is confidential and will be provided only to those who are
+              finally selected.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <span class="faq-number">3</span>
+          <div>
+            <h3 class="question">Is there a possibility of an overseas assignment?</h3>
+            <p class="answer">This is a security matter. However, individuals with travel restrictions will not be
+              selected.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <span class="faq-number">4</span>
+          <div>
+            <h3 class="question">What is the term of service for a spy?</h3>
+            <p class="answer">It depends on the individual's ability.</p>
+          </div>
+        </li>
+        <li class="faq-item">
+          <span class="faq-number">5</span>
+          <div>
+            <h3 class="question">Has anyone died while engaged in espionage activities?</h3>
+            <p class="answer">That information is confidential.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="apply" id="application">
+      <h2 class="section-title">Application</h2>
+      <p class="apply-complete" id="complete" role="status">
+        Application complete.<br />
+        Your file has been received.
+      </p>
+      <form class="apply-form" action="#complete" autocomplete="off">
+        <label class="form-field"><span>Candidate Name</span><input name="name" required /></label>
+        <label class="form-field"><span>Date of Birth</span><input name="birth" inputmode="numeric" required /></label>
+        <label class="form-field"><span>Codename</span><input name="codename" required /></label>
+        <label class="form-field"><span>Primary Skill</span><input name="skill" required /></label>
+        <label class="form-field"><span>Motivation</span><input name="motivation" required /></label>
+        <label class="form-field"><span>Personal Statement</span><input name="statement" required /></label>
+        <button class="form-submit" type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer-cite">Turtles Swim Faster Than Expected, 2005, Satoshi Miki.</p>
+    <img class="footer-image" src="images/footer.webp"
+      alt="Halftone still of a woman resting her chin beside a glass tank" />
+  </footer>
+</body>
+
+</html>
