@@ -258,6 +258,19 @@ section {
   white-space: pre-line;
 }
 
+.information-trigger {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: inherit;
+  border-radius: 50%;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
 .information-item::after {
   content: attr(data-alt);
   position: absolute;
@@ -265,9 +278,10 @@ section {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 12px;
+  padding: inherit;
   color: var(--bg);
   opacity: 0;
+  pointer-events: none;
 }
 
 /* 07 Qualifications (Pure Flex) */

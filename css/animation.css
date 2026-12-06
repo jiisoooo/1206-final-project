@@ -86,13 +86,29 @@ label.dot {
   transition: opacity 0.3s;
 }
 
-.information-item:hover {
+@media (hover: hover) {
+  .information-item:hover {
+    background: var(--orange);
+    color: transparent;
+  }
+
+  .information-item:hover::after {
+    opacity: 1;
+  }
+}
+
+.information-item:has(input:checked) {
   background: var(--orange);
   color: transparent;
 }
 
-.information-item:hover::after {
+.information-item:has(input:checked)::after {
   opacity: 1;
+}
+
+.information-item:has(input:focus-visible) {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
 }
 
 /* Qualifications Cards */
